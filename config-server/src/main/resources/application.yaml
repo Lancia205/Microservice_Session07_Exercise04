@@ -1,0 +1,15 @@
+server:
+  port: 8888
+
+spring:
+  application:
+    name: config-server
+
+  cloud:
+    config:
+      server:
+        git:
+          uri: https://github.com/Lancia205/session07-config-repo.git
+          default-label: master
+          clone-on-start: true
+          refresh-rate: 0
